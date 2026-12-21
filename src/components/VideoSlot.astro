@@ -1,0 +1,25 @@
+---
+interface Props {
+  youtubeId?: string;
+  title: string;
+}
+const { youtubeId, title } = Astro.props;
+---
+{youtubeId ? (
+  <div class="aspect-video w-full rounded-xl overflow-hidden shadow-sm">
+    <iframe
+      class="w-full h-full"
+      src={`https://www.youtube.com/embed/${youtubeId}`}
+      title={title}
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      loading="lazy"
+    ></iframe>
+  </div>
+) : (
+  <div class="aspect-video w-full bg-stone-900 text-stone-300 border-2 border-dashed border-stone-600 rounded-xl flex flex-col items-center justify-center p-6 text-center">
+    <span class="text-3xl mb-2">&#9654;</span>
+    <span class="font-semibold">Video Placeholder</span>
+    <span class="text-xs text-stone-400 mt-1">{title} — Add YouTube ID when ready</span>
+  </div>
+)}

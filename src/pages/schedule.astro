@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Schedule & Sevas">
+  <section class="max-w-4xl mx-auto px-4 py-10 space-y-10">
+    <h1 class="text-3xl font-bold text-red-950">Darshan &amp; Aarti Schedule</h1>
+
+    <div class="bg-white rounded-xl shadow-sm border border-amber-100 overflow-hidden">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-red-950 text-amber-50 text-sm">
+          <tr>
+            <th class="p-4">Session</th>
+            <th class="p-4">Timings</th>
+            <th class="p-4">Notes</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-amber-100 text-sm">
+          <tr>
+            <td class="p-4 font-semibold">Morning Darshan</td>
+            <td class="p-4">7:00 AM – 12:30 PM</td>
+            <td class="p-4 text-stone-600">Suprabhatam &amp; Morning Pooja</td>
+          </tr>
+          <tr>
+            <td class="p-4 font-semibold">Evening Darshan</td>
+            <td class="p-4">5:30 PM – 8:30 PM</td>
+            <td class="p-4 text-stone-600">Sandhya Aarti &amp; Prasadam</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>

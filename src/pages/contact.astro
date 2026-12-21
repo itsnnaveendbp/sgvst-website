@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Contact">
+  <section class="max-w-4xl mx-auto px-4 py-10 space-y-8">
+    <h1 class="text-3xl font-bold text-red-950">Contact &amp; Visit</h1>
+
+    <div class="bg-white p-6 rounded-xl shadow-sm border border-amber-100">
+      <h2 class="font-bold text-lg text-red-950 mb-4">Send an Enquiry</h2>
+      <!-- Sign up at web3forms.com to get a free access key -->
+      <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+        <input type="text" name="name" placeholder="Your Name" required class="w-full border border-stone-300 rounded-lg p-2.5 text-sm" />
+        <input type="email" name="email" placeholder="Your Email" required class="w-full border border-stone-300 rounded-lg p-2.5 text-sm" />
+        <textarea name="message" rows="4" placeholder="How can we help?" required class="w-full border border-stone-300 rounded-lg p-2.5 text-sm"></textarea>
+        <button type="submit" class="bg-red-950 text-amber-50 px-6 py-2.5 rounded-lg text-sm font-semibold hover:bg-red-900">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+</BaseLayout>

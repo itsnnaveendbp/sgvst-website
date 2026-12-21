@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Donor Name",
+    "category": "Annadanam",
+    "year": "2026",
+    "amount": "Optional"
+  },
+  {
+    "name": "Patron Name",
+    "category": "Temple Construction",
+    "year": "2026",
+    "amount": "Optional"
+  }
+]

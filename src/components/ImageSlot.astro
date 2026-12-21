@@ -1,0 +1,28 @@
+---
+interface Props {
+  src?: string;
+  alt: string;
+  aspect?: string;
+  label?: string;
+}
+const {
+  src,
+  alt,
+  aspect = "aspect-video",
+  label = "High-Res Image Placeholder",
+} = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+{src ? (
+  <img
+    src={`${base}${src}`}
+    alt={alt}
+    loading="lazy"
+    class={`w-full ${aspect} object-cover rounded-xl shadow-sm`}
+  />
+) : (
+  <div class={`w-full ${aspect} bg-stone-200 border-2 border-dashed border-stone-400 rounded-xl flex flex-col items-center justify-center text-stone-600 p-4 text-center`}>
+    <span class="font-semibold text-sm">{label}</span>
+    <span class="text-xs mt-1">{alt}</span>
+  </div>
+)}
