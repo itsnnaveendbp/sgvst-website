@@ -1,0 +1,26 @@
+{
+  "en": {
+    "templeName": "SGVST",
+    "fullName": "Sri Gavi Veerabhadra Swamy Temple",
+    "home": "Home",
+    "about": "About",
+    "schedule": "Schedule",
+    "events": "Events",
+    "donors": "Donors",
+    "contact": "Contact",
+    "donate": "Donate",
+    "hours": "Daily Darshan: 7:00 AM – 12:30 PM | 5:30 PM – 8:30 PM"
+  },
+  "kn": {
+    "templeName": "ಶ್ರೀ ಗವಿ ವೀರಭದ್ರ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ",
+    "fullName": "ಶ್ರೀ ಗವಿ ವೀರಭದ್ರ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ",
+    "home": "ಮುಖಪುಟ",
+    "about": "ನಮ್ಮ ಬಗ್ಗೆ",
+    "schedule": "ದರ್ಶನ ಸಮಯ",
+    "events": "ಕಾರ್ಯಕ್ರಮಗಳು",
+    "donors": "ದಾನಿಗಳು",
+    "contact": "ಸಂಪರ್ಕಿಸಿ",
+    "donate": "ದೇಣಿಗೆ",
+    "hours": "ದೈನಂದಿನ ದರ್ಶನ: ಬೆಳಗ್ಗೆ 7:00 – 12:30 | ಸಂಜೆ 5:30 – 8:30"
+  }
+}

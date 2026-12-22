@@ -8,6 +8,13 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://itsnnaveendbp.github.io',
   base: '/sgvst-website',
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'kn'],
+    routing: {
+      prefixDefaultLocale: false,
+    },
+  },
   vite: {
     plugins: [tailwindcss()]
   }

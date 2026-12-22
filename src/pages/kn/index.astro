@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ImageSlot from '../../components/ImageSlot.astro';
+import VideoSlot from '../../components/VideoSlot.astro';
+---
+<BaseLayout title="ಮುಖಪುಟ" lang="kn">
+  <section class="max-w-6xl mx-auto px-4 py-8 space-y-10">
+    <ImageSlot
+      aspect="aspect-[16/7]"
+      label="ಮುಖ್ಯ ಬ್ಯಾನರ್ (1920 x 840 px)"
+      alt="ದೇವಸ್ಥಾನದ ಮುಖ್ಯ ಚಿತ್ರ"
+    />
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-amber-100">
+        <h2 class="font-bold text-red-900 text-lg">ದರ್ಶನ ಸಮಯ</h2>
+        <p class="text-sm mt-2 text-stone-600">
+          ಬೆಳಗ್ಗೆ: 7:00 – 12:30<br />
+          ಸಂಜೆ: 5:30 – 8:30
+        </p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-amber-100">
+        <h2 class="font-bold text-red-900 text-lg">ಮುಂಬರುವ ಕಾರ್ಯಕ್ರಮಗಳು</h2>
+        <p class="text-sm mt-2 text-stone-600">
+          ಮಾಸಿಕ ಅಭಿಷೇಕ, ಹಬ್ಬಗಳು ಮತ್ತು ವಿಶೇಷ ಪೂಜೆಗಳ ವಿವರಗಳು.
+        </p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-amber-100">
+        <h2 class="font-bold text-red-900 text-lg">ದೇಣಿಗೆ ಮತ್ತು ಸೇವೆ</h2>
+        <p class="text-sm mt-2 text-stone-600">
+          ಅನ್ನದಾನ, ಜೀರ್ಣೋದ್ಧಾರ ಮತ್ತು ದೈನಂದಿನ ಸೇವೆಗಳಿಗೆ ಸಹಕರಿಸಿ.
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-red-950 mb-4">ವಿಶೇಷ ವಿಡಿಯೋ</h2>
+      <VideoSlot title="ವಾರ್ಷಿಕ ಉತ್ಸವದ ಮುಖ್ಯಾಂಶಗಳು" />
+    </div>
+  </section>
+</BaseLayout>
